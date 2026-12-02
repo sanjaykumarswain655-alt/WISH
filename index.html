@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Abhipsaa ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #12052d, #47105b, #130d42);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 12px;
+}
+
+/* BIRTHDAY CARD */
+.container {
+    position: relative;
+    z-index: 2;
+    width: 95%;
+    max-width: 550px;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(12px);
+    border: 1px solid #ff8de5;
+    box-shadow: 0 0 35px #ed35d477;
+}
+
+h1 {
+    font-size: 35px;
+    color: #ffdf85;
+    text-shadow: 0 0 15px #ffbd48;
+}
+
+.name {
+    font-size: 43px;
+    color: #ff83db;
+    margin: 12px 0;
+    text-shadow: 0 0 20px #ff00b7;
+}
+
+.message {
+    line-height: 1.8;
+    margin: 20px 0;
+    font-size: 17px;
+}
+
+/* NEET WISH */
+.neet {
+    margin: 20px 0;
+    padding: 18px 12px;
+    border: 1px solid #ff91df;
+    border-radius: 18px;
+    background: rgba(255, 65, 170, 0.12);
+    box-shadow: 0 0 18px #ff38c655;
+    line-height: 1.8;
+}
+
+.neet h2 {
+    color: #ffdf85;
+    margin-bottom: 8px;
+}
+
+.neet strong {
+    color: #ffdf85;
+    font-size: 23px;
+    text-shadow: 0 0 12px #ffbb48;
+}
+
+/* BUTTON */
+button {
+    background: linear-gradient(45deg, #ff168b, #ff75c8);
+    border: 2px solid white;
+    border-radius: 35px;
+    padding: 15px 30px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff3bba;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* GIFT PHOTO */
+#gift {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+#gift img {
+    width: 100%;
+    max-width: 300px;
+    border: 4px solid white;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #ff60d2;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* TREE */
+.tree {
+    position: fixed;
+    bottom: 0;
+    left: 2%;
+    width: 220px;
+    height: 350px;
+    z-index: 1;
+}
+
+.trunk {
+    position: absolute;
+    bottom: 0;
+    left: 95px;
+    width: 35px;
+    height: 230px;
+    background: linear-gradient(90deg, #54220d, #a65a2b, #4a1e10);
+    border-radius: 50% 50% 10% 10%;
+    transform-origin: bottom;
+    animation: grow 3s ease-out forwards;
+}
+
+@keyframes grow {
+    from { transform: scaleY(0); }
+    to { transform: scaleY(1); }
+}
+
+/* TREE BRANCHES */
+.branch {
+    position: absolute;
+    height: 13px;
+    width: 115px;
+    background: #84401f;
+    border-radius: 20px;
+    transform-origin: left;
+}
+
+.b1 {
+    bottom: 160px;
+    left: 105px;
+    transform: rotate(-35deg) scaleX(0);
+    animation: leftBranch 3s 1s forwards;
+}
+
+.b2 {
+    bottom: 190px;
+    left: 105px;
+    transform: rotate(-135deg) scaleX(0);
+    animation: rightBranch 3s 1s forwards;
+}
+
+.b3 {
+    bottom: 115px;
+    left: 105px;
+    transform: rotate(35deg) scaleX(0);
+    animation: lowerBranch 3s 1.5s forwards;
+}
+
+@keyframes leftBranch {
+    to { transform: rotate(-35deg) scaleX(1); }
+}
+
+@keyframes rightBranch {
+    to { transform: rotate(-135deg) scaleX(1); }
+}
+
+@keyframes lowerBranch {
+    to { transform: rotate(35deg) scaleX(1); }
+}
+
+/* BLOOMING FLOWERS */
+.flower {
+    position: absolute;
+    font-size: 27px;
+    opacity: 0;
+    animation: bloom 1.5s ease forwards,
+               sway 3s ease-in-out infinite alternate;
+}
+
+@keyframes bloom {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes sway {
+    from { rotate: -12deg; }
+    to { rotate: 12deg; }
+}
+
+.f1 { left: 15px; top: 65px; animation-delay: 2s, 3.5s; }
+.f2 { left: 105px; top: 20px; animation-delay: 2.5s, 4s; }
+.f3 { left: 170px; top: 75px; animation-delay: 3s, 4.5s; }
+.f4 { left: 45px; top: 145px; animation-delay: 3.5s, 5s; }
+.f5 { left: 140px; top: 135px; animation-delay: 4s, 5.5s; }
+.f6 { left: 90px; top: 85px; animation-delay: 4.5s, 6s; }
+.f7 { left: 185px; top: 160px; animation-delay: 5s, 6.5s; }
+.f8 { left: 0px; top: 120px; animation-delay: 5.5s, 7s; }
+
+/* FALLING PETALS */
+.petal {
+    position: fixed;
+    top: -30px;
+    z-index: 3;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+    }
+}
+
+/* CONFETTI */
+.confetti {
+    position: fixed;
+    top: -15px;
+    z-index: 4;
+    width: 9px;
+    height: 14px;
+    pointer-events: none;
+    animation: confettiFall linear forwards;
+}
+
+@keyframes confettiFall {
+    to {
+        transform: translateY(110vh) rotate(800deg);
+        opacity: 0;
+    }
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 25px;
+    color: #ffd4ed;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    .tree {
+        opacity: 0.5;
+        left: -110px;
+        transform: scale(0.8);
+        transform-origin: bottom left;
+    }
+
+    .container {
+        padding: 30px 15px;
+    }
+
+    h1 { font-size: 29px; }
+    .name { font-size: 36px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BLOOMING TREE -->
+<div class="tree">
+
+    <div class="trunk"></div>
+
+    <div class="branch b1"></div>
+    <div class="branch b2"></div>
+    <div class="branch b3"></div>
+
+    <span class="flower f1">🌸</span>
+    <span class="flower f2">🌺</span>
+    <span class="flower f3">🌸</span>
+    <span class="flower f4">🌼</span>
+    <span class="flower f5">🌸</span>
+    <span class="flower f6">🌺</span>
+    <span class="flower f7">🌸</span>
+    <span class="flower f8">🌷</span>
+
+</div>
+
+<!-- BIRTHDAY MESSAGE -->
+<div class="container">
+
+    <div style="font-size:45px;">🎂🎉🎈</div>
+
+    <h1>Happy Birthday!</h1>
+
+    <div class="name">Abhipsaa ❤️</div>
+
+    <p class="message">
+        May your special day be filled with endless happiness,
+        beautiful memories, laughter and love. 💖
+
+        <br><br>
+
+        May your life bloom like this beautiful tree,
+        becoming more beautiful every day. 🌸
+
+        <br><br>
+
+        Keep smiling and shining always! ✨
+    </p>
+
+    <!-- NEET MOTIVATION -->
+    <div class="neet">
+
+        <h2>🌟 A Special Wish For Your Future 🌟</h2>
+
+        I know you can do it, Abhipsaa!
+
+        <br>
+
+        You should definitely crack
+
+        <br>
+
+        <strong>NEET 2027! 🩺🎓</strong>
+
+        <br>
+
+        Believe in yourself, keep working hard,
+        and never give up on your dreams.
+
+        <br>
+
+        One day, I'll proudly call you DOCTOR! ❤️
+
+    </div>
+
+    <h2>🎁 A Special Surprise For You!</h2>
+
+    <br>
+
+    <button onclick="openGift()">
+        Open Your Gift 🎁
+    </button>
+
+    <!-- GIFT SECTION -->
+    <div id="gift">
+
+        <h2>Surprise!! 🥳❤️</h2>
+
+        <!-- ADD ABHIPSAA'S IMAGE HERE -->
+        <img src="KHUSI.jpeg" alt="Abhipsaa's Photo">
+
+        <p class="message">
+            You are truly special! 💕
+            <br>
+            Stay happy and keep shining forever!
+            <br>
+            All the best, future Doctor! 🩺
+        </p>
+
+    </div>
+
+    <div class="footer">
+        Made with ❤️ just for Abhipsaa
+    </div>
+
+</div>
+
+<script>
+
+// GIFT BUTTON
+function openGift() {
+
+    document.getElementById("gift").style.display = "block";
+
+    document.querySelector("button").innerHTML =
+    "Surprise Opened! ❤️";
+
+    launchConfetti();
+
+}
+
+// CONFETTI ANIMATION
+function launchConfetti() {
+
+    for(let i = 0; i < 120; i++) {
+
+        let c = document.createElement("div");
+
+        c.className = "confetti";
+
+        c.style.left = Math.random() * 100 + "vw";
+
+        c.style.backgroundColor =
+        ["#ff00aa", "#ffff00", "#00ffff",
+         "#ffffff", "#ff6600"][
+        Math.floor(Math.random() * 5)];
+
+        c.style.animationDuration =
+        (Math.random() * 3 + 2) + "s";
+
+        document.body.appendChild(c);
+
+        setTimeout(() => c.remove(), 6000);
+
+    }
+
+}
+
+// FALLING FLOWER PETALS
+function createPetal() {
+
+    let p = document.createElement("div");
+
+    p.className = "petal";
+
+    p.innerHTML = "🌸";
+
+    p.style.left = Math.random() * 100 + "vw";
+
+    p.style.fontSize =
+    (12 + Math.random() * 20) + "px";
+
+    p.style.animationDuration =
+    (4 + Math.random() * 5) + "s";
+
+    document.body.appendChild(p);
+
+    setTimeout(() => p.remove(), 9000);
+
+}
+
+// START ANIMATIONS
+launchConfetti();
+
+setInterval(createPetal, 350);
+
+</script>
+
+</body>
+</html>
